@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmad Tamim Hamad | Ph.D. student in EECS, University of Missouri</title>
+  <meta name="description" content="Ahmad Tamim Hamad is a Ph.D. student in Electrical Engineering and Computer Science at the University of Missouri–Columbia. He researches deep inverse modeling for engineering design and builds data and machine learning software.">
+  <meta name="author" content="Ahmad Tamim Hamad">
+
+  <!-- How the page looks when the link is shared (LinkedIn, Slack, and so on) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmad Tamim Hamad">
+  <meta property="og:description" content="Ph.D. student in Electrical Engineering and Computer Science at the University of Missouri–Columbia. Research in deep inverse modeling; software engineering for data and machine learning.">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Applies the saved light/dark choice before the page paints, so it does not flash -->
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+    } catch (e) {}
+  </script>
+
+  <!-- Structured data that helps Google show the right name and links -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmad Tamim Hamad",
+    "jobTitle": "Ph.D. student in Electrical Engineering and Computer Science",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Missouri–Columbia" },
+    "email": "mailto:ahzkc@umsystem.edu",
+    "sameAs": [
+      "https://github.com/Ahmad-Tamim-Hamad",
+      "https://www.linkedin.com/in/ahmad-tamim-hamad/",
+      "https://scholar.google.com/citations?user=H5ByOiIAAAAJ"
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="page">
+
+  <!-- ============================ SIDEBAR ============================ -->
+  <aside class="sidebar" aria-label="Profile">
+    <div class="avatar">
+      <span class="avatar-initials" aria-hidden="true">ATH</span>
+      <!-- YOUR PHOTO: save a square photo as assets/img/profile.jpg and it appears here automatically -->
+      <img src="assets/img/profile.jpg" alt="Portrait of Ahmad Tamim Hamad" width="88" height="88" onerror="this.remove()">
+    </div>
+
+    <h1 class="name">Ahmad Tamim Hamad</h1>
+    <p class="role-line">Ph.D. student in Electrical Engineering and Computer Science</p>
+    <p class="affiliation">University of Missouri–Columbia</p>
+    <p class="tagline">I research deep inverse modeling for engineering design, and I build data and machine learning software.</p>
+
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Research and projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#honors">Honors</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="button" href="assets/cv/Ahmad_Tamim_Hamad_CV.pdf" download>Download CV</a>
+
+    <ul class="profile-links">
+      <li><a href="mailto:ahzkc@umsystem.edu">Email</a></li>
+      <li><a href="https://github.com/Ahmad-Tamim-Hamad" rel="me noopener" target="_blank">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/ahmad-tamim-hamad/" rel="me noopener" target="_blank">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=H5ByOiIAAAAJ" rel="me noopener" target="_blank">Scholar</a></li>
+    </ul>
+
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+  </aside>
+
+  <!-- ============================ MAIN ============================ -->
+  <main id="main">
+
+    <!-- ---------- About ---------- -->
+    <section class="panel" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I am a Ph.D. student in Electrical Engineering and Computer Science at the University of Missouri–Columbia, advised by Dr. Jordan Malof. My research is on deep inverse modeling for scientific and engineering design, such as metamaterial design: given a response you want, find a design that produces it.</p>
+      <p>I also have more than five years of experience in software engineering, data science, and deep learning. I have built pipelines for sports analytics at ShotTracker, web applications for researchers at the University of Missouri School of Medicine, and automated geospatial reporting for the City of Columbia.</p>
+    </section>
+
+    <!-- ---------- Research and projects ---------- -->
+    <section id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">Research and projects</h2>
+
+      <!-- Featured: current research -->
+      <article class="panel feature">
+        <div class="feature-text">
+          <p class="kind">Current research</p>
+          <h3>Deep inverse modeling when no design can hit the target</h3>
+          <p>An inverse model takes a target response and proposes a design that produces it. I study how methods such as the neural adjoint and conditional invertible neural networks behave when no design can produce the target at all.</p>
+          <p>To test this, I build a generative framework that creates such targets, using autoencoders and normalizing flows, and I evaluate the models across three inverse-design datasets in PyTorch.</p>
+          <p class="meta">With Dr. Jordan Malof, University of Missouri</p>
+        </div>
+        <figure class="reach-figure">
+          <svg viewBox="40 22 334 182" role="img" aria-label="Diagram: a region of responses that some design can produce, with ordinary test targets inside it and one target outside it that no design can produce.">
+            <path class="reach-region" d="M58 118 C52 62 118 34 176 46 C232 30 292 62 286 116 C296 168 226 192 172 180 C116 196 62 170 58 118 Z"/>
+            <circle class="reach-inside" cx="118" cy="98" r="5"/>
+            <circle class="reach-inside" cx="170" cy="134" r="5"/>
+            <circle class="reach-inside" cx="214" cy="84" r="5"/>
+            <circle class="reach-inside" cx="236" cy="142" r="5"/>
+            <circle class="reach-inside" cx="132" cy="150" r="5"/>
+            <line class="reach-gap" x1="288" y1="112" x2="346" y2="104"/>
+            <circle class="reach-outside" cx="354" cy="103" r="7"/>
+          </svg>
+          <figcaption>
+            <ul class="legend">
+              <li><span class="swatch swatch-region" aria-hidden="true"></span>Responses that some design can produce</li>
+              <li><span class="swatch swatch-inside" aria-hidden="true"></span>Ordinary test targets</li>
+              <li><span class="swatch swatch-outside" aria-hidden="true"></span>A target no design can produce</li>
+            </ul>
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- TO ADD A PROJECT: copy one <article class="card"> ... </article> block below and edit it -->
+      <div class="card-grid">
+
+        <article class="card">
+          <p class="kind">Research</p>
+          <h3>Classifying dysplasia in inflammatory bowel disease</h3>
+          <p>Deep learning models that classify dysplasia in patients with inflammatory bowel disease. First-author paper at IEEE-EMBS BHI 2024.</p>
+          <p class="card-links">
+            <a href="https://drive.google.com/file/d/1-zwkC4x3MM7zwhFazKfhCCZQ0_lPlVSe/view" target="_blank" rel="noopener">Read the paper (PDF)</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="kind">Research</p>
+          <h3>Spanish notary records for Spanish language models</h3>
+          <p>Seventeenth-century Spanish American notary records prepared for fine-tuning Spanish large language models. Co-author paper at ACM/IEEE JCDL 2024.</p>
+          <p class="card-links">
+            <a href="https://drive.google.com/file/d/19hW1WKuxbMM4_Bz7LW8lvLfKU9xMV9en/view" target="_blank" rel="noopener">Read the paper (PDF)</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="kind">Engineering</p>
+          <h3>Sports analytics pipelines at ShotTracker</h3>
+          <p>Backend pipelines and SQL datasets for sports analytics applications and machine learning workflows, with automated input validation in Python.</p>
+        </article>
+
+        <article class="card">
+          <p class="kind">Software</p>
+          <h3>Management information system for industrial parks</h3>
+          <p>A multi-phase web application for managing industrial parks, built with Laravel and Next.js.</p>
+        </article>
+
+        <article class="card">
+          <p class="kind">Engineering</p>
+          <h3>Web applications for medical researchers</h3>
+          <p>Internal web applications in Angular and JavaScript for the University of Missouri School of Medicine, connected to backend systems through REST APIs.</p>
+        </article>
+
+        <article class="card">
+          <p class="kind">Engineering</p>
+          <h3>Geospatial reporting for the City of Columbia</h3>
+          <p>Automated geospatial data preparation in Python, with recurring reports and dashboards for city planning and operations.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ---------- Publications ---------- -->
+    <section class="panel" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+
+      <!-- TO ADD A PUBLICATION: copy one <li class="pub"> ... </li> block and edit it. Newest first. -->
+      <ol class="pub-list">
+        <li class="pub">
+          <p class="pub-title">Accurate Classification of Dysplasia in Inflammatory Bowel Disease Patients Using Deep Learning</p>
+          <p class="pub-authors"><strong>Ahmad Tamim Hamad</strong>, Parshad Suthar, Katsiaryna Laziuk, Deepthi Rao, and Praveen Rao</p>
+          <p class="pub-venue">2024 IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI 2024), Houston, TX. 6 pages.</p>
+          <p class="pub-links">
+            <a href="https://drive.google.com/file/d/1-zwkC4x3MM7zwhFazKfhCCZQ0_lPlVSe/view" target="_blank" rel="noopener">PDF</a>
+            <a href="https://openreview.net/forum?id=97HycuEWIn" target="_blank" rel="noopener">OpenReview</a>
+          </p>
+        </li>
+        <li class="pub">
+          <p class="pub-title">Seventeenth-Century Spanish American Notary Records for Fine-Tuning Spanish Large Language Models</p>
+          <p class="pub-authors">Shraboni Sarker, <strong>Ahmad Tamim Hamad</strong>, Hulayyil Alshammari, Viviana Grieco, and Praveen Rao</p>
+          <p class="pub-venue">2024 ACM/IEEE-CS Joint Conference on Digital Libraries (JCDL 2024). 5 pages.</p>
+          <p class="pub-links">
+            <a href="https://drive.google.com/file/d/19hW1WKuxbMM4_Bz7LW8lvLfKU9xMV9en/view" target="_blank" rel="noopener">PDF</a>
+          </p>
+        </li>
+      </ol>
+      <p class="more"><a href="https://scholar.google.com/citations?user=H5ByOiIAAAAJ" target="_blank" rel="noopener">See my Google Scholar profile</a></p>
+    </section>
+
+    <!-- ---------- Experience ---------- -->
+    <section class="panel" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+
+      <!-- TO ADD A JOB: copy one <article class="role"> ... </article> block and edit it -->
+      <article class="role">
+        <p class="role-dates">Jan 2022 – Present</p>
+        <div class="role-body">
+          <h3>Graduate Research Assistant</h3>
+          <p class="role-org">University of Missouri</p>
+          <ul>
+            <li>Build PyTorch pipelines to train models, generate test targets, and evaluate results across three inverse-design datasets.</li>
+            <li>Compress responses with autoencoders and estimate their latent-space density with neural spline flows. Use the lowest-likelihood 5% of responses as starting points for generating test targets.</li>
+            <li>Automate model comparisons and export validation metrics and experiment settings to CSV and JSON.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <p class="role-dates">Jan 2025 – Jun 2025</p>
+        <div class="role-body">
+          <h3>AI Software Engineer</h3>
+          <p class="role-org">ShotTracker, Kansas City</p>
+          <ul>
+            <li>Built backend pipelines and SQL datasets for sports analytics applications and machine learning workflows.</li>
+            <li>Automated input validation in Python and tested, debugged, and deployed production software with the engineering team.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <p class="role-dates">Jan 2023 – Present</p>
+        <div class="role-body">
+          <h3>Graduate Teaching Assistant</h3>
+          <p class="role-org">University of Missouri</p>
+          <ul>
+            <li>Teach programming concepts in labs and help students debug their code during office hours.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <p class="role-dates">Jun 2023 – Aug 2023</p>
+        <div class="role-body">
+          <h3>GIS Intern</h3>
+          <p class="role-org">City of Columbia</p>
+          <ul>
+            <li>Automated geospatial data preparation in Python and built recurring reports and dashboards for city planning and operations.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <p class="role-dates">Jun 2022 – Dec 2022</p>
+        <div class="role-body">
+          <h3>Software Engineer</h3>
+          <p class="role-org">University of Missouri School of Medicine</p>
+          <ul>
+            <li>Built internal web applications in Angular and JavaScript from requirements gathered with researchers and staff. Integrated REST APIs to exchange data between the applications and backend systems.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role">
+        <p class="role-dates">Jun 2016 – Dec 2019</p>
+        <div class="role-body">
+          <h3>DevOps Engineer</h3>
+          <p class="role-org">Ministry of Telecommunications</p>
+          <ul>
+            <li>Developed SQL reports, scripted recurring operational tasks, and supported deployment and monitoring for enterprise applications.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ---------- Skills ---------- -->
+    <section class="panel" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl class="skills">
+        <div class="skill-group">
+          <dt>Programming and data</dt>
+          <dd>
+            <ul class="tags">
+              <li>Python</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>pandas</li><li>NumPy</li><li>SQL Server</li><li>MySQL</li><li>MongoDB</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="skill-group">
+          <dt>Machine learning</dt>
+          <dd>
+            <ul class="tags">
+              <li>PyTorch</li><li>TensorFlow</li><li>Autoencoders</li><li>Normalizing flows</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="skill-group">
+          <dt>Software engineering</dt>
+          <dd>
+            <ul class="tags">
+              <li>Angular</li><li>Flask</li><li>REST APIs</li><li>Git</li><li>Docker</li><li>Linux</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ---------- Education ---------- -->
+    <section class="panel" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul class="rows">
+        <li>
+          <span class="row-when">In progress</span>
+          <span class="row-what"><strong>Ph.D., Electrical Engineering and Computer Science</strong><br>University of Missouri–Columbia</span>
+        </li>
+        <li>
+          <span class="row-when">2021</span>
+          <span class="row-what"><strong>M.Sc., Information Technology</strong><br>University of Mysore, India</span>
+        </li>
+        <li>
+          <span class="row-when"></span>
+          <span class="row-what"><strong>B.Sc., Computer Science</strong><br>Gharjistan University, Afghanistan</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ---------- Honors ---------- -->
+    <section class="panel" id="honors" aria-labelledby="honors-title">
+      <h2 id="honors-title">Honors and awards</h2>
+      <ul class="rows">
+        <li>
+          <span class="row-when">2024</span>
+          <span class="row-what"><strong>Second place, AI Hackathon</strong><br>Institute for Data Science and Informatics, University of Missouri–Columbia</span>
+        </li>
+        <li>
+          <span class="row-when">2023 – Present</span>
+          <span class="row-what"><strong>Upsilon Pi Epsilon Honor Society</strong><br>Honor society for outstanding computer science students</span>
+        </li>
+        <li>
+          <span class="row-when">2021</span>
+          <span class="row-what"><strong>Kanthula Prize, Best International Student (Master's degree)</strong><br>University of Mysore, Karnataka, India</span>
+        </li>
+        <li>
+          <span class="row-when">2019 – 2021</span>
+          <span class="row-what"><strong>Indian Council for Cultural Relations (ICCR) Scholarship</strong></span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ---------- Service ---------- -->
+    <section class="panel" id="service" aria-labelledby="service-title">
+      <h2 id="service-title">Service and leadership</h2>
+      <ul class="rows">
+        <li>
+          <span class="row-when">2024</span>
+          <span class="row-what"><strong>External reviewer</strong><br><a href="https://scis.uohyd.ac.in/~bda2024/cfp.html" target="_blank" rel="noopener">12th International Conference on Big Data and Artificial Intelligence</a></span>
+        </li>
+        <li>
+          <span class="row-when">2023 – Present</span>
+          <span class="row-what"><strong>Member, <a href="https://upe.acm.org/" target="_blank" rel="noopener">Upsilon Pi Epsilon</a></strong><br>University of Missouri–Columbia</span>
+        </li>
+        <li>
+          <span class="row-when">2022 – 2023</span>
+          <span class="row-what"><strong>President, Afghan Students Association</strong><br>University of Missouri–Columbia</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ---------- Contact ---------- -->
+    <section class="panel" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Email is the best way to reach me about research or engineering work.</p>
+      <ul class="rows">
+        <li>
+          <span class="row-when">University email</span>
+          <span class="row-what"><a href="mailto:ahzkc@umsystem.edu">ahzkc@umsystem.edu</a></span>
+        </li>
+        <li>
+          <span class="row-when">Personal email</span>
+          <span class="row-what"><a href="mailto:atamim.hamad@gmail.com">atamim.hamad@gmail.com</a></span>
+        </li>
+        <li>
+          <span class="row-when">Office</span>
+          <span class="row-what">Naka Hall, University of Missouri–Columbia, Columbia, MO 65211</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <p>© <span id="year">2026</span> Ahmad Tamim Hamad</p>
+    </footer>
+  </main>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
